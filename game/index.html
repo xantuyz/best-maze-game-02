@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sunpetal Sky Maze — Pip and the Golden Gate</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='9' fill='%23ffb703'/%3E%3C/svg%3E">
+<style>
+  html,body{margin:0;padding:0;background:#7ed6f2;font-family:Verdana,Geneva,sans-serif;overflow:hidden}
+  #stage{display:flex;align-items:center;justify-content:center;min-height:100vh;background:linear-gradient(#6fd3f7,#b8f1ff 55%,#8fe388)}
+  canvas{width:min(100vw,177.78vh);height:auto;display:block;box-shadow:0 18px 60px rgba(8,60,40,.35);border-radius:14px;background:#aee9ff}
+</style>
+</head>
+<body>
+<main id="stage" aria-label="Sunpetal Sky Maze game">
+<canvas id="sunpetal-canvas" width="1280" height="720" tabindex="0"
+  aria-label="Maze game. Move Pip the fox with WASD or arrow keys, or click a path tile. Collect sunpetals and keys, dodge bees, reach the golden EXIT gate."></canvas>
+</main>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
